@@ -1,0 +1,34 @@
+# Arquivos temporários e de backup do QGIS
+*.qgz~
+*.qgs~
+*.qgd
+*.qgs.bak
+*.qgz.bak
+*_attachments.zip
+.qgis-tmp/
+
+# Arquivos auxiliares gerados ao abrir camadas
+*.aux.xml
+*.shp.xml
+*.cpg.bak
+*.lock
+
+# GeoPackage em uso (arquivos de trava/log do SQLite)
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+
+# Planilhas abertas no Excel/LibreOffice
+~$*
+.~lock.*#
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (scripts/)
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

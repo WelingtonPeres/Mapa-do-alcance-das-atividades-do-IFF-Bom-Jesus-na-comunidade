@@ -1,0 +1,10 @@
+# Mantém o CSV de dados brutos byte a byte como foi exportado (UTF-8 com BOM e fim de linha CRLF)
+dados/brutos/*.csv -text
+
+# Arquivos binários do QGIS e dos mapas
+*.qgz binary
+*.gpkg binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.tif binary
