@@ -1,0 +1,51 @@
+﻿Coluna,Valor,Significado,Linhas
+camada,0. Online / remoto,"Atividade a distância, sem lugar físico",26
+camada,1. Bom Jesus do Itabapoana,"Município (inclui Bom Jesus do Norte-ES, tratada como mesma cidade)",947
+camada,"2. Entorno (noroeste RJ, ES e MG vizinhos)",Municípios vizinhos,130
+camada,3. Sudeste,Outras cidades do Sudeste,66
+camada,4. Brasil,Outras regiões do Brasil,26
+camada,5. Mundo,Fora do Brasil,24
+camada,9. Sem local informado,Notícia sem lugar identificável,24
+grupo_local,A. No campus,Realizada no campus Bom Jesus (ponto fixo no campus),855
+grupo_local,B. Local nomeado,Realizada em lugar identificado fora do campus,53
+grupo_local,C. Só diz que foi feito,"Notícia diz que houve ação, sem lugar; vai para análise por tema/ano, sem mapa",39
+precisao,Google Maps,Endereço confirmado no Google Maps,881
+precisao,município,Centro do município (sem lugar exato),233
+precisao,aproximada,"Ponto aproximado, sem confirmação",61
+precisao,ponto central do distrito,Centro do distrito rural,15
+precisao,Google Maps (propriedade rural),Propriedade rural localizada no Google Maps,1
+precisao,endereço do site da comunidade,Endereço fornecido pela própria instituição,1
+precisao,aproximada (centro de Bom Jesus do Norte),Centro da cidade vizinha,1
+status_bairro,confirmado (endereço no Google Maps),Bairro IBGE atribuído com endereço confirmado,873
+status_bairro,não se aplica (fora da camada 1),Atividade fora do município,296
+status_bairro,pendente: local a confirmar,Lugar ainda sem endereço,5
+status_bairro,"fora do município (Bom Jesus do Norte-ES, tratado como mesma cidade)",ES; sem código IBGE de bairro do município,4
+status_bairro,pendente: bairro IBGE a definir com a malha,Falta a malha de bairros para decidir em qual bairro cai,6
+status_bairro,sem local (grupo C),"Sem lugar, não entra no mapa",39
+status_bairro,não se aplica (lugar natural sem bairro),Rio e similares,3
+status_bairro,confirmado,Bairro IBGE atribuído com outra base de endereço,3
+status_bairro,distrito rural (ponto central); fora da malha de bairros,"Rural; usar dados por distrito do IBGE, não por bairro",14
+tipo,Eventos,,491
+tipo,Extensão e ações com a comunidade,,261
+tipo,Cursos e vagas abertas,,114
+tipo,Premiações e reconhecimento,,110
+tipo,Esporte e cultura,,103
+tipo,Pesquisa e inovação,,95
+tipo,Parcerias,,69
+publico,Externo (abre para a comunidade),,655
+publico,Interno (comunidade escolar),,588
+tipo_lugar,campus,,855
+tipo_lugar,espaço público,,15
+tipo_lugar,distrito rural,,14
+tipo_lugar,evento/feira,,6
+tipo_lugar,cultura,,3
+tipo_lugar,natureza,,3
+tipo_lugar,saúde,,3
+tipo_lugar,assistência social,,3
+tipo_lugar,propriedade rural,,2
+tipo_lugar,comunidade,,1
+tipo_lugar,escola particular,,1
+tipo_lugar,escola,,1
+tipo_lugar,associação,,1
+tipo_lugar,cidade conurbada,,1
+tipo_lugar,empresa,,1

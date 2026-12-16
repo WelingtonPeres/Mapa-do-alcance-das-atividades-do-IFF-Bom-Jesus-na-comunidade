@@ -67,6 +67,7 @@ Os arquivos em `dados/brutos/` não devem ser editados. Qualquer limpeza ou filt
 
 - **Base principal:** `dados/processados/atividades_base_principal_v12.csv`. Cada linha tem o link da notícia de origem e a coluna `usar_no_mapa` diz se o ponto pode ir ao mapa.
 - **Bases por mapa:** `dados/processados/por_mapa/`. Só o mapa dos bairros usa as atividades fora do campus; as 855 atividades no campus ficam num ponto único.
+- **Versões em CSV das planilhas:** `dados/dicionario_csv/` (dicionário, códigos, bairros IBGE e pendências) e `dados/processados/por_mapa/abas_csv/` (uma aba por arquivo).
 - **Base bruta:** `dados/brutos/atividades.csv` é a versão original, sem os links e sem as correções, e não se altera.
 - O PDF em `mapas/pdf/` foi feito com a versão anterior da base e será refeito.
 
