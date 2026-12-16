@@ -1,11 +1,11 @@
 ﻿Pendência,Linhas,Como resolver
 Links de confiança baixa (conferir à mão),0,Abrir o link e confirmar se é a mesma notícia
 Praça da Bíblia e Laguinho sem bairro IBGE,6,Cruzar coordenadas com a Malha de Bairros 2022 (RJ) no QGIS
-"Lugares ainda a confirmar (Fábrica Bousquet, Instituto de Menores, Rotary, Sítio Cerejeiras, CAPS)",1,Confirmar endereços
+"Lugares ainda a confirmar (Fábrica Bousquet, Instituto de Menores, Rotary, Sítio Cerejeiras, CAPS)",5,Confirmar endereços
 Arraial Novo: distrito incerto (Pirapetinga de Bom Jesus ou Calheiros),5,Confirmar com a prefeitura ou o IBGE
-Bom Jesus do Norte-ES sem código IBGE,3,Decidir se entra o município do ES como unidade própria
+Bom Jesus do Norte-ES sem código IBGE,4,Decidir se entra o município do ES como unidade própria
 Códigos dos distritos não registrados,14,Baixar arquivos por distrito do IBGE
-Coordenadas por município (202) e aproximadas (76),278,Refinar quando houver endereço
+Coordenadas por município (202) e aproximadas (75),277,Refinar quando houver endereço
 "Classificação feita pelo título, sem leitura da notícia completa",1243,Amostra de validação manual
 "Lugar de Bom Jesus nomeado e não localizado, ou notícia sem lugar (ISE-Faetec, Rotary e outras)",8,"Se aparecer o endereço, preencher lat/lng na base e trocar usar_no_mapa para sim"
 "Pontos tirados do OpenStreetMap, ainda sem conferência no Google Maps",9,Conferir no Google Maps e corrigir lat/lng se preciso

@@ -168,11 +168,16 @@ def aplica(r):
     return cam
 
 
+LUGAR_NOVO = {"A0987": "Praça Principal de Bom Jesus do Norte"}
+
+
 def ponto_informado(r):
     """Linha que não passou pela revisão das 63 notícias, mas ganhou um ponto do Google Maps."""
     r["lat"], r["lng"] = PONTOS[r["id_atividade"]]
-    r.update(precisao_padrao="endereço/ponto exato", usar_no_mapa="sim", status_bairro="confirmado (revisão manual)",
-             base_endereco="Google Maps (informado na revisão)")
+    if r["id_atividade"] in LUGAR_NOVO:  # a notícia cita um lugar que a base só tinha como a cidade
+        r["localidade"] = r["local_nome"] = LUGAR_NOVO[r["id_atividade"]]
+    # status_bairro não muda: é dele que sai o município (Bom Jesus do Norte)
+    r.update(precisao_padrao="endereço/ponto exato", usar_no_mapa="sim", base_endereco="Google Maps (informado na revisão)")
 
 
 def rio_conta_como_campus(r):

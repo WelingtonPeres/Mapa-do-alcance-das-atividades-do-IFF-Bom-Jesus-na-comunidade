@@ -15,7 +15,7 @@ localidade,texto,Nome padronizado do lugar (camada 1).,Google Maps / notícia,Ca
 tipo_lugar,categoria,"Categoria do lugar: campus, escola, saúde, espaço público, distrito rural…",Classificação do projeto,campus; espaço público; distrito rural; evento/feira; cultura; natureza…,917,73.8
 bairro,texto,Bairro como encontrado na fonte (texto livre; pode incluir ressalvas). Para análise use nm_bairro_ibge.,Google Maps / notícia,Lia Márcia; Centro; distrito de Rosal; Asa Branca (Jorge Assis de Oliveira)…,906,72.9
 endereco,texto,Endereço do lugar.,Google Maps / site da comunidade,"Av. Dário Vieira Borges, 235",887,71.4
-base_endereco,categoria,Fonte do endereço.,Manual,Google Maps; sem local específico na notícia; catalogo.med.br; bethania.com.br,947,76.2
+base_endereco,categoria,Fonte do endereço.,Manual,Google Maps; sem local específico na notícia; catalogo.med.br; bethania.com.br,948,76.3
 cd_municipio_ibge,texto (7 díg.),Código IBGE do município. 3300605 = Bom Jesus do Itabapoana. Vazio fora da camada 1 ou fora do município.,IBGE,3300605,939,75.5
 cd_bairro_ibge,texto (10 díg.),Código do bairro na Malha de Bairros / Agregados por bairros do Censo 2022. Só preenchido quando o bairro foi confirmado.,"IBGE, Censo 2022",3300605005; 3300605001; 3300605002; 3300605010,891,71.7
 nm_bairro_ibge,texto,Nome do bairro no IBGE (pode diferir do usado na cidade).,"IBGE, Censo 2022",Lia Márcia; Centro; Jorge Assis de Oliveira (Asa Branca); Pimentel Marques,891,71.7

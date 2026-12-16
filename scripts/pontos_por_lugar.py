@@ -3,6 +3,7 @@
 
 Entrada:  dados/processados/bom_jesus/atividades_bom_jesus.csv
 Saída:    dados/processados/bom_jesus/pontos_por_lugar.csv / .geojson
+As colunas t_* contam as atividades por tipo (para pizza ou barras no QGIS).
 Cada linha é um ponto distinto (lat, lng) com `n` atividades. A coluna `grupo` separa o
 campus (861 atividades num ponto só) do resto, porque o campus domina qualquer escala.
 Rodar da raiz do projeto:  python scripts/pontos_por_lugar.py
@@ -30,8 +31,11 @@ g = defaultdict(list)
 for r in linhas:
     g[lugar_unico(r) or (r["lat"], r["lng"])].append(r)
 
+TIPOS = {"Eventos": "t_eventos", "Extensão e ações com a comunidade": "t_extensao", "Cursos e vagas abertas": "t_cursos",
+         "Esporte e cultura": "t_esporte_cultura", "Premiações e reconhecimento": "t_premiacoes",
+         "Pesquisa e inovação": "t_pesquisa", "Parcerias": "t_parcerias"}
 COLS = ["id_ponto", "grupo", "lugar", "lugares_no_ponto", "bairro_distrito", "municipio", "n", "n_externo", "n_interno",
-        "ano_min", "ano_max", "precisao_padrao", "lat", "lng"]
+        *TIPOS.values(), "tipo_moda", "tipo_moda_n", "ano_min", "ano_max", "precisao_padrao", "lat", "lng"]
 saida = []
 for chave, rs in g.items():
     # coordenada: a que tem mais linhas (empate: a mais precisa)
@@ -47,6 +51,7 @@ for chave, rs in g.items():
         "bairro_distrito": (Counter(r["bairro_distrito"] for r in rs if r["bairro_distrito"]).most_common(1) or [("", 0)])[0][0],
         "municipio": rs[0]["municipio"], "n": len(rs),
         "n_externo": sum(r["publico"] == "Externo" for r in rs), "n_interno": sum(r["publico"] == "Interno" for r in rs),
+        **{col: sum(r["tipo"] == tipo for r in rs) for tipo, col in TIPOS.items()},
         "ano_min": min(anos), "ano_max": max(anos),
         "precisao_padrao": Counter(r["precisao_padrao"] for r in rs_ponto).most_common(1)[0][0], "lat": lat, "lng": lng})
 for x in saida:
@@ -54,6 +59,12 @@ for x in saida:
     if x["lugares_no_ponto"] and x["precisao_padrao"] == "centro do município":
         n_l = len(x["lugares_no_ponto"].split("; "))
         x["lugar"], x["bairro_distrito"] = f"Centro do município ({n_l} lugares sem endereço)", ""
+for x in saida:
+    # moda do tipo no ponto; empate vira classe própria ("Empate"), listando os tipos em tipo_empate
+    topo = max(x[c] for c in TIPOS.values())
+    vencedores = [tp for tp, c in TIPOS.items() if x[c] == topo]
+    x["tipo_moda"] = vencedores[0] if len(vencedores) == 1 else "Empate"
+    x["tipo_moda_n"] = topo
 saida.sort(key=lambda x: (x["grupo"] != "Campus", -x["n"]))
 for i, x in enumerate(saida, 1):
     x["id_ponto"] = f"P{i:02d}"
