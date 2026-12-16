@@ -19,6 +19,8 @@ Cada notícia recebeu estes campos (a descrição completa de todas as colunas e
 
 ### Camadas de alcance
 
+Na base v13, a coluna `camada` traz só o nome (Bom Jesus do Itabapoana, Entorno, Sudeste, Brasil, Mundo, Online, Sem local informado). Os números abaixo são os códigos da base bruta.
+
 | Camada | Significado |
 |---|---|
 | 1 | Bom Jesus do Itabapoana |
@@ -43,11 +45,12 @@ As linhas das camadas 0 e 9, e as que não têm `lat`/`lng`, não viram ponto no
 ├── dados/
 │   ├── brutos/                 # dados como foram exportados, sem alteração
 │   │   └── atividades.csv
-│   ├── processados/            # base principal e tudo o que deriva dela
-│   │   ├── atividades_base_principal_v12.csv / .geojson
-│   │   └── por_mapa/           # uma base para cada mapa (CSV, GeoJSON e planilha)
-│   ├── dicionario_de_dados.md  # o que significa cada coluna
-│   └── dicionario_de_dados_v12.xlsx  # dicionário completo da base principal
+│   ├── processados/            # bases prontas para usar (v14)
+│   │   ├── bom_jesus/          # atividades_bom_jesus.csv / .geojson
+│   │   └── fora/               # atividades_fora.csv / .geojson e um GeoJSON por camada
+│   ├── conferencia/            # listas usadas para conferir as notícias à mão
+│   ├── dicionario/             # dicionario_de_dados.md e dicionário em planilha/CSV
+│   └── arquivo/                # versão anterior (v13), guardada só como histórico
 ├── qgis/
 │   ├── estilos/                # estilos das camadas (.qml)
 │   └── camadas_base/           # limites de municípios, estados e outras camadas de fundo
@@ -55,7 +58,7 @@ As linhas das camadas 0 e 9, e as que não têm `lat`/`lng`, não viram ponto no
 │   └── pdf/                    # mapas finais exportados do QGIS
 ├── relatorio/
 │   └── figuras/                # imagens usadas no relatório
-└── scripts/                    # scripts de preparação dos dados
+└── scripts/                    # separar_bom_jesus.py gera as bases; historico/ guarda os anteriores
 ```
 
 O arquivo do projeto do QGIS (`.qgz`) fica direto na pasta `qgis/`.
@@ -64,16 +67,17 @@ Os arquivos em `dados/brutos/` não devem ser editados. Qualquer limpeza ou filt
 
 ## Qual arquivo usar
 
-- **Base principal:** `dados/processados/atividades_base_principal_v12.csv`. Cada linha tem o link da notícia de origem e a coluna `usar_no_mapa` diz se o ponto pode ir ao mapa.
-- **Bases por mapa:** `dados/processados/por_mapa/`. Só o mapa dos bairros usa as atividades fora do campus; as 855 atividades no campus ficam num ponto único.
-- **Versões em CSV das planilhas:** `dados/dicionario_csv/` (dicionário, códigos e pendências) e `dados/processados/por_mapa/abas_csv/` (uma aba por arquivo).
+- **Bom Jesus do Itabapoana e Bom Jesus do Norte:** `dados/processados/bom_jesus/atividades_bom_jesus.csv` (946 linhas). Além das colunas da base, tem `municipio`, `rua` e `ponto_referencia`. Para o mapa use o `.geojson`, que só traz as 938 linhas com ponto.
+- **Todo o resto:** `dados/processados/fora/atividades_fora.csv` (297 linhas), com o ponto sempre no centro do município. Para uma camada de cada vez, use `fora_entorno.geojson`, `fora_sudeste.geojson`, `fora_brasil.geojson` ou `fora_mundo.geojson`. As atividades online e sem local não têm ponto e ficam só no CSV.
+- **Colunas e valores:** `dados/dicionario/dicionario_de_dados.md`.
 - **Base bruta:** `dados/brutos/atividades.csv` é a versão original, sem os links e sem as correções, e não se altera.
+- **Histórico:** `dados/arquivo/` guarda a v13 (base única antes da separação). Não use para mapas novos.
 
 ## Como abrir no QGIS
 
 1. Clone ou baixe o repositório inteiro, mantendo a estrutura de pastas.
 2. Abra o arquivo `.qgz` da pasta `qgis/`. As camadas apontam para os dados por caminhos relativos, então o projeto abre em qualquer computador.
-3. Para montar a camada de pontos do zero: **Camada > Adicionar camada > Texto delimitado**, escolha `dados/processados/atividades_base_principal_v12.csv` (ou uma base de `por_mapa/`), codificação UTF-8, delimitador vírgula, campo X = `lng`, campo Y = `lat`, SRC EPSG:4326 (WGS 84).
+3. Para montar a camada de pontos: o jeito mais simples é **Camada > Adicionar camada > Adicionar camada vetorial** e escolher um `.geojson` de `dados/processados/`. Para usar o CSV: **Camada > Adicionar camada > Texto delimitado**, escolha `atividades_bom_jesus.csv` ou `atividades_fora.csv`, codificação UTF-8, delimitador vírgula, campo X = `lng`, campo Y = `lat`, SRC EPSG:4326 (WGS 84).
 4. Antes de salvar o projeto, confira em **Projeto > Propriedades > Geral** que **Salvar caminhos** está como **Relativo**. Com caminho absoluto, o projeto quebra quando aberto em outra máquina.
 5. Camadas de fundo baixadas (limites do IBGE, por exemplo) vão em `qgis/camadas_base/`, e os estilos salvos com **Estilos > Salvar estilo** vão em `qgis/estilos/`.
 

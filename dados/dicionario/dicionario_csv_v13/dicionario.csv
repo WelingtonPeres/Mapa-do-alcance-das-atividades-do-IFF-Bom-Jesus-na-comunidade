@@ -1,0 +1,30 @@
+﻿Coluna,Tipo,Descrição,Origem,Exemplos / valores,Preenchidas,% de 1243
+id_atividade,texto,Identificador único da linha (A0001…). Muda se a base for reordenada; use junto com a versão.,Gerado,"A0001, A0002…",1243,100
+data,data AAAA-MM-DD,Data de publicação da notícia no site do campus.,Site do campus,2026-12-09,1243,100
+ano,inteiro,Ano extraído da data.,Derivado de data,"2013, 2023, 2025…",1243,100
+tipo,categoria,Classificação temática da atividade (manual/automática a partir do título).,Classificação do projeto,Eventos; Extensão e ações com a comunidade; Cursos e vagas abertas; Premiações e reconhecimento; Esporte e cultura; Pesquisa e inovação; Parcerias,1243,100
+publico,categoria,Público da atividade: Interno ou Externo.,Classificação do projeto,Externo; Interno,1243,100
+local_citado,texto livre,"Lugar citado na notícia, como aparece no texto.",Notícia,campus; Bom Jesus do Itabapoana; Rio de Janeiro; online; Cambuci…,1243,100
+camada,categoria,Escala geográfica da atividade (ver aba Códigos).,Classificação do projeto,Bom Jesus do Itabapoana; Entorno; Sudeste; Brasil; Mundo; Online; Sem local informado,1243,100
+titulo,texto,Título da notícia.,Site do campus,—,1243,100
+lat,decimal,"Latitude (graus decimais, WGS84).",Google Maps ou centro do município/distrito,-21.1357815,1193,96
+lng,decimal,"Longitude (graus decimais, WGS84).",Idem,-41.6604536,1193,96
+precisao,categoria,Origem/qualidade da coordenada (ver aba Códigos).,Classificação do projeto,Google Maps; município; aproximada; ponto central do distrito; Google Maps (propriedade rural); endereço do site da comunidade; aproximada (centro de Bom Jesus do Norte),1193,96
+grupo_local,categoria,"Só na camada 1: A No campus, B Local nomeado, C Só diz que foi feito.",Classificação do projeto,A. No campus; B. Local nomeado; C. Só diz que foi feito,947,76.2
+localidade,texto,Nome padronizado do lugar (camada 1).,Google Maps / notícia,Campus Bom Jesus (IFF); Rosal; Praça Governador Portela; Parque de Exposições (Cavil)…,910,73.2
+tipo_lugar,categoria,"Categoria do lugar: campus, escola, saúde, espaço público, distrito rural…",Classificação do projeto,campus; espaço público; distrito rural; evento/feira; cultura; natureza…,910,73.2
+bairro,texto,Bairro como encontrado na fonte (texto livre; pode incluir ressalvas). Para análise use nm_bairro_ibge.,Google Maps / notícia,Lia Márcia; Centro; distrito de Rosal; Asa Branca (Jorge Assis de Oliveira)…,906,72.9
+endereco,texto,Endereço do lugar.,Google Maps / site da comunidade,"Av. Dário Vieira Borges, 235",877,70.6
+base_endereco,categoria,Fonte do endereço.,Manual,Google Maps; sem local específico na notícia; catalogo.med.br; bethania.com.br,941,75.7
+cd_municipio_ibge,texto (7 díg.),Código IBGE do município. 3300605 = Bom Jesus do Itabapoana. Vazio fora da camada 1 ou fora do município.,IBGE,3300605,901,72.5
+cd_bairro_ibge,texto (10 díg.),Código do bairro na Malha de Bairros / Agregados por bairros do Censo 2022. Só preenchido quando o bairro foi confirmado.,"IBGE, Censo 2022",3300605005; 3300605001; 3300605002; 3300605010,876,70.5
+nm_bairro_ibge,texto,Nome do bairro no IBGE (pode diferir do usado na cidade).,"IBGE, Censo 2022",Lia Márcia; Centro; Jorge Assis de Oliveira (Asa Branca); Pimentel Marques,876,70.5
+distrito,texto,"Distrito do município: Bom Jesus do Itabapoana, Calheiros, Carabuçu, Pirapetinga de Bom Jesus, Rosal, Serrinha.",IBGE / pesquisa,Bom Jesus do Itabapoana; Rosal; a confirmar (Pirapetinga de Bom Jesus ou Calheiros),896,72.1
+status_bairro,categoria,Situação da localização por bairro (ver aba Códigos).,Classificação do projeto,"confirmado (endereço no Google Maps); não se aplica (fora da camada 1); sem local (grupo C); distrito rural (ponto central); fora da malha de bairros; pendente: bairro IBGE a definir com a malha; pendente: local a confirmar; fora do município (Bom Jesus do Norte-ES, tratado como mesma cidade); não se aplica (lugar natural sem bairro); confirmado",1243,100
+unidade_analise,categoria,"Unidade para análise por bairro. Campus (aberto à comunidade ou interno) não entra na contagem por bairro; só ""Local nomeado (fora do campus)"" entra.",Classificação do projeto,Campus – aberto à comunidade; Campus – interno; fora da camada 1; Local nomeado (fora do campus); Sem local informado,1243,100
+local_nome,texto,"Nome do lugar para rótulo no mapa (localidade, ou o local citado na notícia).",Classificação do projeto,Campus Bom Jesus (IFF); Bom Jesus do Itabapoana; Rio de Janeiro; online,1243,100
+precisao_padrao,categoria,"Precisão da coordenada, padronizada: endereço/ponto exato, centro do distrito, centro do município, aproximada, sem coordenada.",Classificação do projeto,endereço/ponto exato; centro do município; aproximada; sem coordenada; centro do distrito,1243,100
+bairro_distrito,texto,"Bairro ou distrito, só o nome. Campus = Lia Márcia (só para localizar o campus; não entra na análise por bairro). Vazio fora da camada 1 e quando o local ainda está a confirmar (ver status_bairro).",Classificação do projeto,Lia Márcia; Centro; Rosal; Asa Branca; Laguinho,899,72.3
+usar_no_mapa,categoria,"sim ou não: se a linha tem coordenada e lugar específico, e portanto pode virar ponto no mapa. A exatidão do ponto fica em precisao_padrao.",Classificação do projeto,sim; não,1243,100
+link_noticia,URL,Endereço da notícia no site do campus (portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/...). Vazio quando a notícia não foi achada na listagem.,Site do campus,https://portal1.iff.edu.br/nossos-campi/bom-jesus-do-itabapoana/noticias/iff-participa-de-encontro-estadual-sobre-indicacoes-geograficas-com-tres-projetos-em-desenvolvimento,1243,100
+link_confianca,categoria,"Confiança do link: alta (data + título batem), media (data bate e o assunto confere, ou única notícia da data; os de título divergente foram revisados um a um), baixa (não usada), sem (não achado).",Cruzamento do projeto,alta; media,1243,100
