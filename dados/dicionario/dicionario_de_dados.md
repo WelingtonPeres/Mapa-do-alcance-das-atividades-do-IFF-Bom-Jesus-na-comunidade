@@ -61,7 +61,7 @@ Uma linha por notícia publicada no site do campus Bom Jesus do Itabapoana do IF
 
 ---
 
-## `arquivo/atividades_base_principal_v13.csv` (histórico: base única antes da separação)
+## v13: base única antes da separação (histórico, só no git)
 
 Versão tratada da base bruta. É a base de referência para mapas e gráficos. O dicionário completo, com tipo, origem, exemplos e quantas linhas estão preenchidas em cada coluna, está em [`dicionario_de_dados_v13.xlsx`](dicionario_de_dados_v13.xlsx) (descreve a v13; ainda sem `municipio`, `rua` e `ponto_referencia`).
 
@@ -93,9 +93,9 @@ Colunas acrescentadas em relação à base bruta:
 | `link_noticia` | Endereço da notícia no site do campus. Preenchido em todas as linhas. |
 | `link_confianca` | `alta` (data e título batem) ou `media` (data bate e o assunto confere, sem leitura do texto completo). |
 
-`arquivo/atividades_base_principal_v13.geojson` traz só as linhas com `usar_no_mapa` = `sim`, em pontos, para abrir direto no QGIS.
+`atividades_base_principal_v13.geojson` traz só as linhas com `usar_no_mapa` = `sim`, em pontos, para abrir direto no QGIS.
 
-## `arquivo/por_mapa_v13/` (histórico)
+## v13: bases por mapa (histórico, só no git)
 
 Uma base para cada mapa, todas geradas a partir da base principal.
 

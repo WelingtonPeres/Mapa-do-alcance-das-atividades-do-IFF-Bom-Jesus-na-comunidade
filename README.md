@@ -49,8 +49,7 @@ As linhas das camadas 0 e 9, e as que não têm `lat`/`lng`, não viram ponto no
 │   │   ├── bom_jesus/          # atividades_bom_jesus.csv / .geojson
 │   │   └── fora/               # atividades_fora.csv / .geojson e um GeoJSON por camada
 │   ├── conferencia/            # listas usadas para conferir as notícias à mão
-│   ├── dicionario/             # dicionario_de_dados.md e dicionário em planilha/CSV
-│   └── arquivo/                # versão anterior (v13), guardada só como histórico
+│   └── dicionario/             # dicionario_de_dados.md e dicionário em planilha/CSV
 ├── qgis/
 │   ├── estilos/                # estilos das camadas (.qml)
 │   └── camadas_base/           # limites de municípios, estados e outras camadas de fundo
@@ -71,7 +70,7 @@ Os arquivos em `dados/brutos/` não devem ser editados. Qualquer limpeza ou filt
 - **Todo o resto:** `dados/processados/fora/atividades_fora.csv` (297 linhas), com o ponto sempre no centro do município. Para uma camada de cada vez, use `fora_entorno.geojson`, `fora_sudeste.geojson`, `fora_brasil.geojson` ou `fora_mundo.geojson`. As atividades online e sem local não têm ponto e ficam só no CSV.
 - **Colunas e valores:** `dados/dicionario/dicionario_de_dados.md`.
 - **Base bruta:** `dados/brutos/atividades.csv` é a versão original, sem os links e sem as correções, e não se altera.
-- **Histórico:** `dados/arquivo/` guarda a v13 (base única antes da separação). Não use para mapas novos.
+- **Histórico:** a v12 e a v13 não estão mais nas pastas, mas ficam no git (`git log -- dados`). O script `scripts/separar_bom_jesus.py` parte da v13, que está no commit `e7bfad5` (`dados/arquivo/`).
 
 ## Como abrir no QGIS
 

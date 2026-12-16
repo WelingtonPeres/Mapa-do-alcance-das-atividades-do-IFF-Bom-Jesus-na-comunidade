@@ -12,6 +12,8 @@ Entradas:  dados/arquivo/atividades_base_principal_v13.csv
 Saídas:    dados/processados/bom_jesus/atividades_bom_jesus.csv / .geojson
            dados/processados/fora/atividades_fora.csv / .geojson
            dados/processados/fora/fora_entorno | fora_sudeste | fora_brasil | fora_mundo .geojson
+A v13 não está mais na pasta. Para rodar de novo, restaure-a do git:
+    git show e7bfad5:dados/arquivo/atividades_base_principal_v13.csv  (salvar em dados/arquivo/)
 Rodar da raiz do projeto:  python scripts/separar_bom_jesus.py
 """
 import csv
