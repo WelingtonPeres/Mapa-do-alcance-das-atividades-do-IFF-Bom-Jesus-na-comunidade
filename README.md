@@ -43,8 +43,12 @@ As linhas das camadas 0 e 9, e as que não têm `lat`/`lng`, não viram ponto no
 ├── dados/
 │   ├── brutos/                 # dados como foram exportados, sem alteração
 │   │   └── atividades.csv
-│   ├── processados/            # tabelas e camadas derivadas (filtros, contagens, GeoPackage)
-│   └── dicionario_de_dados.md  # o que significa cada coluna
+│   ├── processados/            # base principal e tudo o que deriva dela
+│   │   ├── atividades_base_principal_v12.csv / .geojson
+│   │   ├── por_mapa/           # uma base para cada mapa (CSV, GeoJSON e planilha)
+│   │   └── ibge/               # tabelas do Censo 2022 por bairro
+│   ├── dicionario_de_dados.md  # o que significa cada coluna
+│   └── dicionario_de_dados_v12.xlsx  # dicionário completo da base principal
 ├── qgis/
 │   ├── estilos/                # estilos das camadas (.qml)
 │   └── camadas_base/           # limites de municípios, estados e outras camadas de fundo
@@ -52,18 +56,25 @@ As linhas das camadas 0 e 9, e as que não têm `lat`/`lng`, não viram ponto no
 │   └── pdf/                    # mapas finais exportados do QGIS
 ├── relatorio/
 │   └── figuras/                # imagens usadas no relatório
-└── scripts/                    # scripts de preparação dos dados
+└── scripts/                    # scripts de preparação dos dados (links, dicionário); historico/ guarda as versões anteriores
 ```
 
 O arquivo do projeto do QGIS (`.qgz`) fica direto na pasta `qgis/`.
 
 Os arquivos em `dados/brutos/` não devem ser editados. Qualquer limpeza ou filtro vai para `dados/processados/`, para que a origem de cada número continue rastreável.
 
+## Qual arquivo usar
+
+- **Base principal:** `dados/processados/atividades_base_principal_v12.csv`. Cada linha tem o link da notícia de origem e a coluna `usar_no_mapa` diz se o ponto pode ir ao mapa.
+- **Bases por mapa:** `dados/processados/por_mapa/`. Só o mapa dos bairros usa as atividades fora do campus; as 855 atividades no campus ficam num ponto único.
+- **Base bruta:** `dados/brutos/atividades.csv` é a versão original, sem os links e sem as correções, e não se altera.
+- O PDF em `mapas/pdf/` foi feito com a versão anterior da base e será refeito.
+
 ## Como abrir no QGIS
 
 1. Clone ou baixe o repositório inteiro, mantendo a estrutura de pastas.
 2. Abra o arquivo `.qgz` da pasta `qgis/`. As camadas apontam para os dados por caminhos relativos, então o projeto abre em qualquer computador.
-3. Para montar a camada de pontos do zero: **Camada > Adicionar camada > Texto delimitado**, escolha `dados/brutos/atividades.csv`, codificação UTF-8, delimitador vírgula, campo X = `lng`, campo Y = `lat`, SRC EPSG:4326 (WGS 84).
+3. Para montar a camada de pontos do zero: **Camada > Adicionar camada > Texto delimitado**, escolha `dados/processados/atividades_base_principal_v12.csv` (ou uma base de `por_mapa/`), codificação UTF-8, delimitador vírgula, campo X = `lng`, campo Y = `lat`, SRC EPSG:4326 (WGS 84).
 4. Antes de salvar o projeto, confira em **Projeto > Propriedades > Geral** que **Salvar caminhos** está como **Relativo**. Com caminho absoluto, o projeto quebra quando aberto em outra máquina.
 5. Camadas de fundo baixadas (limites do IBGE, por exemplo) vão em `qgis/camadas_base/`, e os estilos salvos com **Estilos > Salvar estilo** vão em `qgis/estilos/`.
 
