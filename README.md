@@ -45,8 +45,7 @@ As linhas das camadas 0 e 9, e as que não têm `lat`/`lng`, não viram ponto no
 │   │   └── atividades.csv
 │   ├── processados/            # base principal e tudo o que deriva dela
 │   │   ├── atividades_base_principal_v12.csv / .geojson
-│   │   ├── por_mapa/           # uma base para cada mapa (CSV, GeoJSON e planilha)
-│   │   └── ibge/               # tabelas do Censo 2022 por bairro
+│   │   └── por_mapa/           # uma base para cada mapa (CSV, GeoJSON e planilha)
 │   ├── dicionario_de_dados.md  # o que significa cada coluna
 │   └── dicionario_de_dados_v12.xlsx  # dicionário completo da base principal
 ├── qgis/
@@ -67,7 +66,7 @@ Os arquivos em `dados/brutos/` não devem ser editados. Qualquer limpeza ou filt
 
 - **Base principal:** `dados/processados/atividades_base_principal_v12.csv`. Cada linha tem o link da notícia de origem e a coluna `usar_no_mapa` diz se o ponto pode ir ao mapa.
 - **Bases por mapa:** `dados/processados/por_mapa/`. Só o mapa dos bairros usa as atividades fora do campus; as 855 atividades no campus ficam num ponto único.
-- **Versões em CSV das planilhas:** `dados/dicionario_csv/` (dicionário, códigos, bairros IBGE e pendências) e `dados/processados/por_mapa/abas_csv/` (uma aba por arquivo).
+- **Versões em CSV das planilhas:** `dados/dicionario_csv/` (dicionário, códigos e pendências) e `dados/processados/por_mapa/abas_csv/` (uma aba por arquivo).
 - **Base bruta:** `dados/brutos/atividades.csv` é a versão original, sem os links e sem as correções, e não se altera.
 - O PDF em `mapas/pdf/` foi feito com a versão anterior da base e será refeito.
 

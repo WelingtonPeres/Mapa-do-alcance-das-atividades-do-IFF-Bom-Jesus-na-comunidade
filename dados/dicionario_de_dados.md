@@ -99,10 +99,3 @@ Uma base para cada mapa, todas geradas a partir da base principal.
 - `grafico_campus_por_ano.csv`: atividades do campus por ano e público.
 
 Cada mapa vem em `.csv` (com `lat` e `lng`) e `.geojson`.
-
-## `processados/ibge/`
-
-Tabelas do Censo 2022 (Agregados por bairros, IBGE) para os 11 bairros de Bom Jesus do Itabapoana, ligadas pelo código do bairro.
-
-- `alfab_bairros.csv`: população de 15 anos ou mais, analfabetos e taxa de analfabetismo, total e por faixa etária e sexo.
-- `saneamento_bairros.csv`: água, esgoto e destino do lixo por bairro.
