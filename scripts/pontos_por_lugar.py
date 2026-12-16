@@ -34,7 +34,7 @@ for r in linhas:
 TIPOS = {"Eventos": "t_eventos", "Extensão e ações com a comunidade": "t_extensao", "Cursos e vagas abertas": "t_cursos",
          "Esporte e cultura": "t_esporte_cultura", "Premiações e reconhecimento": "t_premiacoes",
          "Pesquisa e inovação": "t_pesquisa", "Parcerias": "t_parcerias"}
-COLS = ["id_ponto", "grupo", "lugar", "lugares_no_ponto", "bairro_distrito", "municipio", "n", "n_externo", "n_interno",
+COLS = ["id_ponto", "grupo", "zona", "lugar", "lugares_no_ponto", "bairro_distrito", "municipio", "n", "n_externo", "n_interno",
         *TIPOS.values(), "tipo_moda", "tipo_moda_n", "ano_min", "ano_max", "precisao_padrao", "lat", "lng"]
 saida = []
 for chave, rs in g.items():
@@ -59,6 +59,15 @@ for x in saida:
     if x["lugares_no_ponto"] and x["precisao_padrao"] == "centro do município":
         n_l = len(x["lugares_no_ponto"].split("; "))
         x["lugar"], x["bairro_distrito"] = f"Centro do município ({n_l} lugares sem endereço)", ""
+# zona: distância ao campus em metros (SIRGAS 2000 / UTM 24S); até 5 km é a cidade (inclui Bom Jesus do Norte),
+# além disso são os distritos. Serve de filtro simples no QGIS (o filtro de camada GeoJSON só aceita SQL).
+from pyproj import Transformer
+_t = Transformer.from_crs(4326, 31984, always_xy=True)
+_cx, _cy = _t.transform(-41.6604536, -21.1357815)
+for x in saida:
+    _x, _y = _t.transform(float(x["lng"]), float(x["lat"]))
+    d = ((_x - _cx) ** 2 + (_y - _cy) ** 2) ** 0.5
+    x["zona"] = "Campus" if x["grupo"] == "Campus" else ("Cidade" if d <= 5000 else "Distritos")
 for x in saida:
     # moda do tipo no ponto; empate vira classe própria ("Empate"), listando os tipos em tipo_empate
     topo = max(x[c] for c in TIPOS.values())

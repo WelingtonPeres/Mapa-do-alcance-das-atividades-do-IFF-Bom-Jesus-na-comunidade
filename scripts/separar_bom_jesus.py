@@ -218,6 +218,17 @@ for r in interna + fora:
     else:
         r["lat"], r["lng"] = f"{float(r['lat']):.7f}".rstrip("0").rstrip("."), f"{float(r['lng']):.7f}".rstrip("0").rstrip(".")
 
+# Bairro das atividades de Bom Jesus do Norte: vem do polígono (OpenStreetMap), porque o IBGE não delimitou bairros lá.
+_gpkg = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "qgis", "camadas_base", "bairros_bj_norte.gpkg")
+if os.path.exists(_gpkg):
+    import geopandas as gpd
+    from shapely.geometry import Point
+    _b = gpd.read_file(_gpkg)
+    for r in interna:
+        if r["municipio"] == NORTE and r["lat"]:
+            dentro = _b[_b.contains(Point(float(r["lng"]), float(r["lat"])))]
+            r["bairro_distrito"] = dentro.iloc[0]["NM_BAIRRO"] if len(dentro) else "Bom Jesus do Norte (ES)"
+
 ordem = list(cab)
 i = ordem.index("bairro_distrito") + 1
 cab_bj = ordem[:i] + ["municipio", "rua", "ponto_referencia"] + ordem[i:]
