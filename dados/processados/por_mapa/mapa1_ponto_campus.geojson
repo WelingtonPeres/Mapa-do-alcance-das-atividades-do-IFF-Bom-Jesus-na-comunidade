@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [-41.6604536, -21.1357815]}, "properties": {"nome": "Campus IFF Bom Jesus", "total": 855, "abertas_a_comunidade": 440, "internas": 415}}]}
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [-41.6604536, -21.1357815]}, "properties": {"nome": "Campus IFF Bom Jesus", "total": 855, "abertas_a_comunidade": 440, "internas": 415, "bairro": "Lia Márcia"}}]}

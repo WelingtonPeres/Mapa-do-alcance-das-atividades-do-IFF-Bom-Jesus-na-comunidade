@@ -16,15 +16,17 @@ precisao,ponto central do distrito,Centro do distrito rural,15
 precisao,Google Maps (propriedade rural),Propriedade rural localizada no Google Maps,1
 precisao,endereço do site da comunidade,Endereço fornecido pela própria instituição,1
 precisao,aproximada (centro de Bom Jesus do Norte),Centro da cidade vizinha,1
-status_bairro,confirmado (endereço no Google Maps),Bairro IBGE atribuído com endereço confirmado,873
+status_bairro,confirmado (malha de bairros IBGE 2022),Bairro definido pelo cruzamento do ponto com a Malha de Bairros 2022 (campus incluído),882
 status_bairro,não se aplica (fora da camada 1),Atividade fora do município,296
 status_bairro,pendente: local a confirmar,Lugar ainda sem endereço,5
 status_bairro,"fora do município (Bom Jesus do Norte-ES, tratado como mesma cidade)",ES; sem código IBGE de bairro do município,4
-status_bairro,pendente: bairro IBGE a definir com a malha,Falta a malha de bairros para decidir em qual bairro cai,6
 status_bairro,sem local (grupo C),"Sem lugar, não entra no mapa",39
 status_bairro,não se aplica (lugar natural sem bairro),Rio e similares,3
-status_bairro,confirmado,Bairro IBGE atribuído com outra base de endereço,3
-status_bairro,distrito rural (ponto central); fora da malha de bairros,"Rural; usar dados por distrito do IBGE, não por bairro",14
+status_bairro,distrito rural (confirmado na malha de distritos IBGE 2022); fora da malha de bairros,"Ponto dentro de um distrito rural; não há bairro, use o distrito",14
+status_bairro,confirmado (endereço no Google Maps),Bairro IBGE atribuído com endereço confirmado,0
+status_bairro,confirmado,Bairro IBGE atribuído com outra base de endereço,0
+status_bairro,distrito rural (ponto central); fora da malha de bairros,"Rural; usar dados por distrito do IBGE, não por bairro",0
+status_bairro,pendente: bairro IBGE a definir com a malha,Falta a malha de bairros para decidir em qual bairro cai,0
 tipo,Eventos,,491
 tipo,Extensão e ações com a comunidade,,261
 tipo,Cursos e vagas abertas,,114

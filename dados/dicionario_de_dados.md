@@ -61,9 +61,9 @@ Uma linha por notícia publicada no site do campus Bom Jesus do Itabapoana do IF
 
 ---
 
-## `processados/atividades_base_principal_v12.csv` (base principal)
+## `processados/atividades_base_principal_v13.csv` (base principal)
 
-Versão tratada da base bruta. É a base de referência para mapas e gráficos. O dicionário completo, com tipo, origem, exemplos e quantas linhas estão preenchidas em cada coluna, está em [`dicionario_de_dados_v12.xlsx`](dicionario_de_dados_v12.xlsx).
+Versão tratada da base bruta. É a base de referência para mapas e gráficos. O dicionário completo, com tipo, origem, exemplos e quantas linhas estão preenchidas em cada coluna, está em [`dicionario_de_dados_v13.xlsx`](dicionario_de_dados_v13.xlsx).
 
 - **Linhas:** 1.243 atividades (a bruta tem 1.270). Saíram as 27 atividades cuja notícia não foi encontrada no site do campus, porque a base exige que toda linha tenha o link da fonte.
 - **Mesmas colunas da base bruta**, menos `observacao` (estava vazia).
@@ -75,9 +75,10 @@ Colunas acrescentadas em relação à base bruta:
 |---|---|
 | `id_atividade` | Identificador único (A0001, A0002, ...). |
 | `cd_municipio_ibge` | Código IBGE do município (3300605 = Bom Jesus do Itabapoana). |
-| `cd_bairro_ibge`, `nm_bairro_ibge` | Código e nome do bairro no Censo 2022 (Agregados por bairros). Só para bairros confirmados. |
-| `distrito` | Distrito do município. |
-| `status_bairro` | Situação da localização por bairro (confirmado, pendente, distrito rural, fora do município, não se aplica). |
+| `cd_bairro_ibge`, `nm_bairro_ibge` | Código e nome do bairro na Malha de Bairros 2022 do IBGE, definidos pelo cruzamento do ponto com o polígono do bairro. Só para bairros confirmados. |
+| `cd_distrito_ibge`, `nm_distrito_ibge` | Código e nome do distrito na malha do IBGE 2022, definidos pelo cruzamento do ponto com o polígono do distrito. |
+| `distrito` | Distrito citado na fonte. |
+| `status_bairro` | Situação da localização por bairro (confirmado na malha IBGE 2022, pendente, distrito rural, fora do município, não se aplica). |
 | `unidade_analise` | `Campus – aberto à comunidade`, `Campus – interno`, `Local nomeado (fora do campus)`, `Sem local informado` ou `fora da camada 1`. Só `Local nomeado` entra na análise por bairro: as atividades no campus caem todas no mesmo ponto (bairro Lia Márcia) e distorceriam a contagem. |
 | `local_nome` | Rótulo do lugar para o mapa. |
 | `precisao_padrao` | Precisão do ponto em 5 níveis: `endereço/ponto exato`, `centro do distrito`, `centro do município`, `aproximada`, `sem coordenada`. |
@@ -86,7 +87,7 @@ Colunas acrescentadas em relação à base bruta:
 | `link_noticia` | Endereço da notícia no site do campus. Preenchido em todas as linhas. |
 | `link_confianca` | `alta` (data e título batem) ou `media` (data bate e o assunto confere, sem leitura do texto completo). |
 
-`processados/atividades_base_principal_v12.geojson` traz só as linhas com `usar_no_mapa` começando por `sim`, em pontos, para abrir direto no QGIS.
+`processados/atividades_base_principal_v13.geojson` traz só as linhas com `usar_no_mapa` começando por `sim`, em pontos, para abrir direto no QGIS.
 
 ## `processados/por_mapa/`
 
