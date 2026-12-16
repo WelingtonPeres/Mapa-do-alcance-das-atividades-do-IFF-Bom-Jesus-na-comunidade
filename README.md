@@ -67,6 +67,7 @@ Os arquivos em `dados/brutos/` não devem ser editados. Qualquer limpeza ou filt
 ## Qual arquivo usar
 
 - **Bom Jesus do Itabapoana e Bom Jesus do Norte:** `dados/processados/bom_jesus/atividades_bom_jesus.csv` (946 linhas). Além das colunas da base, tem `municipio`, `rua` e `ponto_referencia`. Para o mapa use o `.geojson`, que só traz as 938 linhas com ponto.
+- **Mapa de pontos proporcionais de Bom Jesus:** `dados/processados/bom_jesus/pontos_por_lugar.geojson` (uma linha por lugar, com `n` atividades; a coluna `grupo` separa o campus dos demais).
 - **Todo o resto:** `dados/processados/fora/atividades_fora.csv` (297 linhas), com o ponto sempre no centro do município. Para uma camada de cada vez, use `fora_entorno.geojson`, `fora_sudeste.geojson`, `fora_brasil.geojson` ou `fora_mundo.geojson`. As atividades online e sem local não têm ponto e ficam só no CSV.
 - **Colunas e valores:** `dados/dicionario/dicionario_de_dados.md`.
 - **Base bruta:** `dados/brutos/atividades.csv` é a versão original, sem os links e sem as correções, e não se altera.

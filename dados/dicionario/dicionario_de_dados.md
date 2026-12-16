@@ -120,4 +120,6 @@ A base principal v13 separada em duas, com a revisão manual das 63 notícias se
 
 O bairro continua em `bairro_distrito`. Lugar nomeado que não foi localizado vira `Sem local informado` em `unidade_analise`.
 
+**`pontos_por_lugar`** (`processados/bom_jesus/`): atividades de Bom Jesus contadas por lugar, para o mapa de pontos proporcionais. Colunas: `id_ponto`, `grupo` (Campus ou Fora do campus), `lugar`, `lugares_no_ponto`, `bairro_distrito`, `municipio`, `n`, `n_externo`, `n_interno`, `ano_min`, `ano_max`, `precisao_padrao`. Lugares iguais com pontos muito próximos foram juntados. O Rio Itabapoana conta como campus.
+
 **`atividades_fora`** (297 linhas): todo o resto, na mesma estrutura da v13 e sem campos de bairro, rua ou lugar. O ponto é sempre o centro do município. Há também um GeoJSON por camada (`fora_entorno`, `fora_sudeste`, `fora_brasil`, `fora_mundo`); Online e Sem local informado não têm ponto.

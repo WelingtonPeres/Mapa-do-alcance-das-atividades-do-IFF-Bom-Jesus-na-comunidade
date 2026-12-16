@@ -9,6 +9,8 @@
 Entradas:  dados/arquivo/atividades_base_principal_v13.csv
            dados/conferencia/conferir_sem_lugar_analisado.csv
            dados/conferencia/conferir_locais_sem_coordenada.csv  (pontos do Google Maps)
+           dados/conferencia/pontos_informados.csv  (outros pontos do Google Maps)
+O Rio Itabapoana conta como parte do campus (decisão do projeto).
 Saídas:    dados/processados/bom_jesus/atividades_bom_jesus.csv / .geojson
            dados/processados/fora/atividades_fora.csv / .geojson
            dados/processados/fora/fora_entorno | fora_sudeste | fora_brasil | fora_mundo .geojson
@@ -37,6 +39,8 @@ def le(*caminho):
 cab, base = le("arquivo", "atividades_base_principal_v13.csv")
 _, ana = le("conferencia", "conferir_sem_lugar_analisado.csv")
 _, loc = le("conferencia", "conferir_locais_sem_coordenada.csv")
+_, pontos = le("conferencia", "pontos_informados.csv")
+PONTOS = {p["id_atividade"]: (p["lat"], p["lng"]) for p in pontos}
 ana = {a["id_atividade"]: a for a in ana}
 
 # Notícias que falam de Bom Jesus mas não dizem o lugar: continuam na base de Bom Jesus
@@ -70,6 +74,9 @@ for l in loc:
         MANUAL[l["id_atividade"]] = (nums[0], nums[1])
     elif "IFF" in (l["lat_confirmada"] + l["lng_confirmada"]).upper():
         MANUAL[l["id_atividade"]] = CAMPUS_PT
+
+# Pontos informados depois (Google Maps) para linhas já existentes na base; valem também para as revisadas.
+MANUAL.update(PONTOS)
 
 IBGE_BAIRRO = {"Centro": "3300605001", "Lia Márcia": "3300605005"}
 RUA_RE = re.compile(r"^(R\.|Rua|Av\.|Avenida|Praça|Rodovia|Beco|Travessa|Estrada)\b")
@@ -161,9 +168,30 @@ def aplica(r):
     return cam
 
 
+def ponto_informado(r):
+    """Linha que não passou pela revisão das 63 notícias, mas ganhou um ponto do Google Maps."""
+    r["lat"], r["lng"] = PONTOS[r["id_atividade"]]
+    r.update(precisao_padrao="endereço/ponto exato", usar_no_mapa="sim", status_bairro="confirmado (revisão manual)",
+             base_endereco="Google Maps (informado na revisão)")
+
+
+def rio_conta_como_campus(r):
+    """O Rio Itabapoana fica ao lado do campus; por decisão do projeto, conta como parte dele."""
+    r.update(lat=CAMPUS_PT[0], lng=CAMPUS_PT[1], precisao_padrao="endereço/ponto exato", usar_no_mapa="sim",
+             unidade_analise="Campus – aberto à comunidade" if r["publico"] == "Externo" else "Campus – interno",
+             grupo_local="A. No campus", bairro_distrito="Lia Márcia", cd_bairro_ibge=IBGE_BAIRRO["Lia Márcia"],
+             nm_bairro_ibge="Lia Márcia", status_bairro="confirmado (revisão manual)",
+             localidade="Rio Itabapoana (ao lado do campus)", local_nome="Rio Itabapoana (ao lado do campus)",
+             base_endereco="contado como campus (revisão manual)")
+
+
 interna, fora = [], []
 for r in base:
     cam = aplica(r)
+    if cam == BJ and r["localidade"] == "Rio Itabapoana":
+        rio_conta_como_campus(r)
+    elif cam == BJ and r["id_atividade"] in PONTOS and r["id_atividade"] not in ana:
+        ponto_informado(r)
     a = ana.get(r["id_atividade"])
     if cam == BJ:
         if r["id_atividade"] in RUA:
