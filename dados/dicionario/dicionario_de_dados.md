@@ -63,13 +63,13 @@ Uma linha por notícia publicada no site do campus Bom Jesus do Itabapoana do IF
 
 ## v13: base única antes da separação (histórico, só no git)
 
-Versão tratada da base bruta. É a base de referência para mapas e gráficos. O dicionário completo, com tipo, origem, exemplos e quantas linhas estão preenchidas em cada coluna, está em [`dicionario_de_dados_v13.xlsx`](dicionario_de_dados_v13.xlsx) (descreve a v13; ainda sem `municipio`, `rua` e `ponto_referencia`).
+Versão tratada da base bruta. É a base de referência para mapas e gráficos. O dicionário completo, com tipo, origem, exemplos e quantas linhas estão preenchidas em cada coluna, está em [`dicionario_de_dados.xlsx`](dicionario_de_dados.xlsx).
 
 - **Linhas:** 1.243 atividades (a bruta tem 1.270). Saíram as 27 atividades cuja notícia não foi encontrada no site do campus, porque a base exige que toda linha tenha o link da fonte.
 - **Mesmas colunas da base bruta**, menos `observacao` (estava vazia).
 - **Codificação:** UTF-8 com BOM, separador vírgula.
 
-**Mudanças da v13 em relação à v12** (a v12 continua na pasta, sem alteração):
+**Mudanças da v13 em relação à v12** (a v12 e a v13 saíram das pastas e ficam só no git):
 
 - `publico`: só `Externo` ou `Interno`.
 - `camada`: só o nome (`Bom Jesus do Itabapoana`, `Entorno`, `Sudeste`, `Brasil`, `Mundo`, `Online`, `Sem local informado`), sem o número. Os números 0 a 9 valem só para a base bruta.
