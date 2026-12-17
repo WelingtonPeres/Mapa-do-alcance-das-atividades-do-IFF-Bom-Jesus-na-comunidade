@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "pontos_mundo",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "pais": "Portugal", "n": 6, "n_externo": 0, "n_interno": 6, "tipo_moda": "Parcerias", "tipos": "Parcerias (4); Premiações e reconhecimento (1); Pesquisa e inovação (1)", "ano_min": 2016, "ano_max": 2024, "lat": 39.4, "lng": -8.2 }, "geometry": { "type": "Point", "coordinates": [ -8.2, 39.4 ] } },
+{ "type": "Feature", "properties": { "pais": "Canadá", "n": 4, "n_externo": 0, "n_interno": 4, "tipo_moda": "Parcerias", "tipos": "Parcerias (2); Eventos (1); Pesquisa e inovação (1)", "ano_min": 2013, "ano_max": 2022, "lat": 56.1, "lng": -106.3 }, "geometry": { "type": "Point", "coordinates": [ -106.3, 56.1 ] } },
+{ "type": "Feature", "properties": { "pais": "Estados Unidos", "n": 3, "n_externo": 1, "n_interno": 2, "tipo_moda": "Premiações e reconhecimento", "tipos": "Premiações e reconhecimento (2); Pesquisa e inovação (1)", "ano_min": 2020, "ano_max": 2023, "lat": 39.8, "lng": -98.6 }, "geometry": { "type": "Point", "coordinates": [ -98.6, 39.8 ] } },
+{ "type": "Feature", "properties": { "pais": "França", "n": 3, "n_externo": 0, "n_interno": 3, "tipo_moda": "Pesquisa e inovação", "tipos": "Pesquisa e inovação (2); Eventos (1)", "ano_min": 2014, "ano_max": 2021, "lat": 46.6, "lng": 2.4 }, "geometry": { "type": "Point", "coordinates": [ 2.4, 46.6 ] } },
+{ "type": "Feature", "properties": { "pais": "Cuba", "n": 1, "n_externo": 0, "n_interno": 1, "tipo_moda": "Pesquisa e inovação", "tipos": "Pesquisa e inovação (1)", "ano_min": 2013, "ano_max": 2013, "lat": 23.1136, "lng": -82.3666 }, "geometry": { "type": "Point", "coordinates": [ -82.3666, 23.1136 ] } },
+{ "type": "Feature", "properties": { "pais": "Austrália", "n": 1, "n_externo": 1, "n_interno": 0, "tipo_moda": "Pesquisa e inovação", "tipos": "Pesquisa e inovação (1)", "ano_min": 2018, "ano_max": 2018, "lat": -25.3, "lng": 133.8 }, "geometry": { "type": "Point", "coordinates": [ 133.8, -25.3 ] } },
+{ "type": "Feature", "properties": { "pais": "Argentina", "n": 1, "n_externo": 0, "n_interno": 1, "tipo_moda": "Eventos", "tipos": "Eventos (1)", "ano_min": 2015, "ano_max": 2015, "lat": -34.6037, "lng": -58.3816 }, "geometry": { "type": "Point", "coordinates": [ -58.3816, -34.6037 ] } },
+{ "type": "Feature", "properties": { "pais": "Espanha", "n": 1, "n_externo": 0, "n_interno": 1, "tipo_moda": "Premiações e reconhecimento", "tipos": "Premiações e reconhecimento (1)", "ano_min": 2023, "ano_max": 2023, "lat": 40.4, "lng": -3.7 }, "geometry": { "type": "Point", "coordinates": [ -3.7, 40.4 ] } },
+{ "type": "Feature", "properties": { "pais": "Irlanda", "n": 1, "n_externo": 0, "n_interno": 1, "tipo_moda": "Parcerias", "tipos": "Parcerias (1)", "ano_min": 2023, "ano_max": 2023, "lat": 53.1, "lng": -7.7 }, "geometry": { "type": "Point", "coordinates": [ -7.7, 53.1 ] } },
+{ "type": "Feature", "properties": { "pais": "Moçambique", "n": 1, "n_externo": 1, "n_interno": 0, "tipo_moda": "Parcerias", "tipos": "Parcerias (1)", "ano_min": 2017, "ano_max": 2017, "lat": -18.7, "lng": 35.5 }, "geometry": { "type": "Point", "coordinates": [ 35.5, -18.7 ] } },
+{ "type": "Feature", "properties": { "pais": "Reino Unido", "n": 1, "n_externo": 0, "n_interno": 1, "tipo_moda": "Eventos", "tipos": "Eventos (1)", "ano_min": 2014, "ano_max": 2014, "lat": 51.5074, "lng": -0.1278 }, "geometry": { "type": "Point", "coordinates": [ -0.1278, 51.5074 ] } },
+{ "type": "Feature", "properties": { "pais": "Zâmbia", "n": 1, "n_externo": 1, "n_interno": 0, "tipo_moda": "Parcerias", "tipos": "Parcerias (1)", "ano_min": 2017, "ano_max": 2017, "lat": -13.1, "lng": 27.8 }, "geometry": { "type": "Point", "coordinates": [ 27.8, -13.1 ] } }
+]
+}

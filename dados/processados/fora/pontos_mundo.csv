@@ -1,0 +1,13 @@
+pais,n,n_externo,n_interno,tipo_moda,tipos,ano_min,ano_max,lat,lng
+Portugal,6,0,6,Parcerias,Parcerias (4); Premiações e reconhecimento (1); Pesquisa e inovação (1),2016,2024,39.4,-8.2
+Canadá,4,0,4,Parcerias,Parcerias (2); Eventos (1); Pesquisa e inovação (1),2013,2022,56.1,-106.3
+Estados Unidos,3,1,2,Premiações e reconhecimento,Premiações e reconhecimento (2); Pesquisa e inovação (1),2020,2023,39.8,-98.6
+França,3,0,3,Pesquisa e inovação,Pesquisa e inovação (2); Eventos (1),2014,2021,46.6,2.4
+Cuba,1,0,1,Pesquisa e inovação,Pesquisa e inovação (1),2013,2013,23.1136,-82.3666
+Austrália,1,1,0,Pesquisa e inovação,Pesquisa e inovação (1),2018,2018,-25.3,133.8
+Argentina,1,0,1,Eventos,Eventos (1),2015,2015,-34.6037,-58.3816
+Espanha,1,0,1,Premiações e reconhecimento,Premiações e reconhecimento (1),2023,2023,40.4,-3.7
+Irlanda,1,0,1,Parcerias,Parcerias (1),2023,2023,53.1,-7.7
+Moçambique,1,1,0,Parcerias,Parcerias (1),2017,2017,-18.7,35.5
+Reino Unido,1,0,1,Eventos,Eventos (1),2014,2014,51.5074,-0.1278
+Zâmbia,1,1,0,Parcerias,Parcerias (1),2017,2017,-13.1,27.8

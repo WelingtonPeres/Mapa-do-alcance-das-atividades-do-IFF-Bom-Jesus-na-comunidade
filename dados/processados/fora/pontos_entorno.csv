@@ -1,0 +1,50 @@
+﻿id_ponto,tipo_ponto,lugar,lugares_no_ponto,n,n_externo,n_interno,t_eventos,t_extensao,t_cursos,t_esporte_cultura,t_premiacoes,t_pesquisa,t_parcerias,tipo_moda,tipo_moda_n,ano_min,ano_max,precisao_padrao,lat,lng
+R01,Município ou lugar,Campos dos Goytacazes,"Campos dos Goytacazes; UENF; UENF, Campos dos Goytacazes",23,4,19,4,9,0,5,4,1,0,Extensão e ações com a comunidade,9,2010,2026,centro do município,-21.7545,-41.3244
+R02,Município ou lugar,Cambuci,Cambuci; Campus Avançado Cambuci,19,16,3,5,5,3,0,0,1,5,Empate,5,2010,2022,centro do município,-21.573,-41.917
+R03,Município ou lugar,Venda Nova do Imigrante,,8,2,6,1,5,1,0,1,0,0,Extensão e ações com a comunidade,5,2015,2022,centro do município,-20.3267,-41.1358
+R04,Município ou lugar,Varre-Sai,,6,6,0,1,3,1,0,0,0,1,Extensão e ações com a comunidade,3,2012,2026,centro do município,-20.9293,-41.8661
+R05,Município ou lugar,Vitória,,6,2,4,1,0,0,0,3,1,1,Premiações e reconhecimento,3,2012,2018,centro do município,-20.3155,-40.3128
+R06,Município ou lugar,Itaperuna,,5,1,4,0,3,0,0,1,1,0,Extensão e ações com a comunidade,3,2009,2016,centro do município,-21.2056,-41.8875
+R07,Município ou lugar,Italva,,4,2,2,0,1,0,0,0,0,3,Parcerias,3,2011,2026,centro do município,-21.4244,-41.7011
+R08,Município ou lugar,Pirapetinga,,3,3,0,0,1,2,0,0,0,0,Cursos e vagas abertas,2,2023,2023,centro do município,-21.6556,-42.3417
+R09,Município ou lugar,São José do Calçado,Calçado; São José do Calçado,3,3,0,0,1,1,1,0,0,0,Empate,1,2014,2023,centro do município,-21.0256,-41.6547
+R10,Município ou lugar,Santo Antônio de Pádua,,3,1,2,2,0,0,0,1,0,0,Eventos,2,2010,2022,centro do município,-21.5378,-42.1806
+R11,Município ou lugar,Apiacá,Apiacá; Apiacá (ES),3,3,0,1,2,0,0,0,0,0,Extensão e ações com a comunidade,2,2009,2017,centro do município,-21.1513,-41.5651
+R12,Município ou lugar,Cachoeiro de Itapemirim (ES),Cachoeiro de Itapemirim; Cachoeiro de Itapemirim (ES),2,0,2,2,0,0,0,0,0,0,Eventos,2,2018,2024,centro do município,-20.8489,-41.1128
+R13,Município ou lugar,Laje do Muriaé,,2,1,1,0,2,0,0,0,0,0,Extensão e ações com a comunidade,2,2011,2023,centro do município,-21.2147,-42.125
+R14,Município ou lugar,Bonsucesso,,2,2,0,0,2,0,0,0,0,0,Extensão e ações com a comunidade,2,2018,2022,aproximada,-21.12,-41.56
+R15,Município ou lugar,São Francisco do Itabapoana,,2,2,0,0,2,0,0,0,0,0,Extensão e ações com a comunidade,2,2015,2019,centro do município,-21.4694,-41.1094
+R16,Município ou lugar,Natividade,,2,2,0,1,0,1,0,0,0,0,Empate,1,2012,2019,centro do município,-21.0386,-41.97
+R17,Município ou lugar,Quissamã,,2,2,0,0,1,1,0,0,0,0,Empate,1,2016,2017,centro do município,-22.1072,-41.4697
+R18,Município ou lugar,Alegre (ES),,2,1,1,1,1,0,0,0,0,0,Empate,1,2015,2017,centro do município,-20.7589,-41.5328
+R19,Município ou lugar,São Fidélis,,2,2,0,1,0,1,0,0,0,0,Empate,1,2012,2013,centro do município,-21.6481,-41.7478
+R20,Município ou lugar,Santa Teresa (ES),,1,0,1,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2026,2026,centro do município,-19.9358,-40.6014
+R21,Município ou lugar,Macaé,,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2025,2025,centro do município,-22.3708,-41.7869
+R22,Município ou lugar,Recanto Italva (Comunidade Bethânia),,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2025,2025,endereço/ponto exato,-21.364,-41.692
+R23,Município ou lugar,Santa Maria Madalena,,1,1,0,1,0,0,0,0,0,0,Eventos,1,2023,2023,centro do município,-21.9544,-42.0097
+R24,Município ou lugar,Santo Eduardo (RJ),,1,0,1,1,0,0,0,0,0,0,Eventos,1,2023,2023,aproximada,-21.3917,-41.2394
+R25,Município ou lugar,Afonso Cláudio (ES),,1,1,0,0,0,0,0,0,0,1,Parcerias,1,2023,2023,centro do município,-20.0764,-41.125
+R26,Município ou lugar,Ponte do Itabapoana,,1,1,0,0,0,1,0,0,0,0,Cursos e vagas abertas,1,2023,2023,aproximada,-21.04,-41.6
+R27,Município ou lugar,Campos Guarus,,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2023,2023,aproximada,-21.72,-41.3
+R28,Município ou lugar,Mimoso do Sul (ES),,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2023,2023,centro do município,-21.0636,-41.3639
+R29,Município ou lugar,Dores do Rio Preto,,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2022,2022,centro do município,-20.6903,-41.8403
+R30,Município ou lugar,Alfredo Chaves,,1,0,1,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2015,2015,centro do município,-20.6372,-40.7447
+R31,Município ou lugar,Rio Paraíba do Sul,,1,0,1,1,0,0,0,0,0,0,Eventos,1,2015,2015,aproximada,-21.67,-42.07
+R32,Município ou lugar,Guaxindiba,,1,0,1,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2014,2014,aproximada,-21.42,-41.02
+R33,Município ou lugar,Itaocara,,1,0,1,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2014,2014,centro do município,-21.6736,-42.0775
+R34,Município ou lugar,Manhumirim (MG),,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2013,2013,centro do município,-20.3581,-41.9528
+R35,Município ou lugar,Cardoso Moreira,,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2013,2013,centro do município,-21.4889,-41.6169
+R36,Município ou lugar,Espera Feliz (MG),,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2012,2012,centro do município,-20.6522,-41.9072
+R37,Município ou lugar,Martins Soares (MG),,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2012,2012,centro do município,-20.2486,-41.8683
+R38,Município ou lugar,Muqui (ES),,1,0,1,0,0,0,1,0,0,0,Esporte e cultura,1,2012,2012,centro do município,-20.9494,-41.3461
+R39,Município ou lugar,Miracema,,1,0,1,0,0,0,0,0,1,0,Pesquisa e inovação,1,2011,2011,centro do município,-21.415,-42.1944
+R40,Município ou lugar,"Fazenda Santo Amaro (Boaventura, Itaperuna)",,1,0,1,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2011,2011,centro do distrito,-21.3118664,-41.6610356
+R41,Referência regional,Assentamento Santa Rita,Assentamento Cachoeira das Garças; Assentamento Josué de Castro; Assentamento Santa Rita; Rio de Janeiro e Espírito Santo; São Benedito; aldeia indígena,6,5,1,0,6,0,0,0,0,0,Extensão e ações com a comunidade,6,2016,2024,aproximada,-21.2,-41.9
+R42,Referência regional,Espírito Santo,,4,1,3,0,3,0,0,1,0,0,Extensão e ações com a comunidade,3,2011,2026,aproximada,-19.6,-40.6
+R43,Referência regional,Região Noroeste Fluminense,Noroeste Fluminense; Região Noroeste Fluminense; região noroeste fluminense,4,3,1,0,3,0,0,1,0,0,Extensão e ações com a comunidade,3,2016,2020,aproximada,-21.2,-41.95
+R44,Referência regional,Minas Gerais e Espírito Santo,,2,1,1,0,2,0,0,0,0,0,Extensão e ações com a comunidade,2,2017,2023,aproximada,-20,-42
+R45,Referência regional,Campos dos Goytacazes e Cambuci,,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2024,2024,aproximada,-21.66,-41.62
+R46,Referência regional,municípios parceiros (ES e RJ),,1,1,0,0,0,1,0,0,0,0,Cursos e vagas abertas,1,2020,2020,aproximada,-21,-41.5
+R47,Referência regional,Grande Vitória,,1,0,1,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2019,2019,aproximada,-20.3,-40.3
+R48,Referência regional,Norte e Noroeste Fluminense,,1,1,0,0,0,0,0,0,0,1,Parcerias,1,2019,2019,aproximada,-21.5,-41.8
+R49,Referência regional,Região dos Lagos,,1,1,0,0,1,0,0,0,0,0,Extensão e ações com a comunidade,1,2012,2012,aproximada,-22.88,-42.02
